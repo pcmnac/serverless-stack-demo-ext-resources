@@ -69,7 +69,7 @@ The `prod` stage turns on safeguards: DynamoDB deletion protection and point-in-
 - **Engines enforced.** `"engines": {"node": ">=22.0.0"}`; `packageManager` pins Yarn.
 - **GitHub Actions pinned by SHA** (`uses: owner/repo@<sha> # vX.Y.Z`), `contents: read` permissions, CodeQL and dependency review on pull requests. No deploy job and no AWS credentials in CI.
 - **Dependabot** (`.github/dependabot.yml`) bumps everything weekly with a 3-day cooldown.
-- `yarn npm audit --severity high` runs in CI.
+- `yarn npm audit --severity high` runs in CI. `resolutions` pins `tar` to a patched release (reached only through the macOS-only optional `fsevents` -> `node-gyp`).
 
 ## Security
 

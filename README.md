@@ -71,6 +71,10 @@ The `prod` stage turns on safeguards: DynamoDB deletion protection and point-in-
 - **Dependabot** (`.github/dependabot.yml`) bumps everything weekly with a 3-day cooldown.
 - `yarn npm audit --severity high` runs in CI. `resolutions` pins `tar` to a patched release (reached only through the macOS-only optional `fsevents` -> `node-gyp`).
 
+## Documentation
+
+[AGENTS.md](./AGENTS.md) (notes for coding agents), [docs/adr](./docs/adr/README.md) (decision records) and [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Security
 
 See [SECURITY.md](./SECURITY.md).
